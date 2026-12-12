@@ -58,3 +58,5 @@ Québec, Canada
 **buffstersquest-support.skating711@passfwd.com**
 
 _Whack-a-Weirdo · BuffstersQuest · Québec, Canada_
+
+[Politique de confidentialité en français](https://buffster55.github.io/whack-a-weirdo-privacy/fr.html)
