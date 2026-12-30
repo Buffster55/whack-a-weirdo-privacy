@@ -1,12 +1,12 @@
 # Whack-a-Weirdo — Privacy Policy
 
-**Last updated:** December 29, 2026
+**Last updated:** December 30, 2026
 **Developer and data controller:** Robert Vandal, sole proprietor operating as BuffstersQuest, Québec, Canada
 **Privacy contact:** buffstersquest-support.skating711@passfwd.com
 
 ## About Whack-a-Weirdo
 
-Whack-a-Weirdo is a single-player Meta Quest game playable in virtual reality (VR) and mixed reality (MR), designed for seated play and intended for players age 10 and older. The app is self-certified with Meta as Mixed Ages. The game uses an independent Meta age-category service. Whack-a-Weirdo supports offline gameplay and local scores. Build 10619 includes disabled WORLDWIDE leaderboard controls. The planned Build 10623 update removes these controls and the associated online leaderboard functionality. Neither version retrieves online rankings or submits player scores to online leaderboards.
+Whack-a-Weirdo is a single-player Meta Quest game playable in virtual reality (VR) and mixed reality (MR), designed for seated play and intended for players age 10 and older. The app is self-certified with Meta as Mixed Ages. The game uses an independent Meta age-category service. Whack-a-Weirdo supports offline gameplay and local scores. Build 10619 includes disabled WORLDWIDE leaderboard controls. Build 10623, released December 30, 2026, removes these controls and the associated online leaderboard functionality. Neither version retrieves online rankings or submits player scores to online leaderboards.
 
 ## What personal data Whack-a-Weirdo collects and processes
 
